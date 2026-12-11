@@ -1,0 +1,20 @@
+{
+  "$description": "Company facts used by the build. Leave a field empty rather than guessing: empty fields are omitted from the site and reported by the build as missing content. Never add clients, partners, testimonials, accreditations or achievements here or anywhere else without owner confirmation. logo_artwork_status: set to \"approved\" only when the owner approves the vector redraw in assets/brand/ against assets/references/.",
+  "legal_name": "Palladium Labs Pty Ltd",
+  "brand_name": "Palladium Labs",
+  "tagline": "Intelligent, reliable, purpose-built software.",
+  "summary": "Palladium Labs is an independent software development company creating intelligent, reliable and purpose-built software products across multiple industries.",
+  "base_url": "",
+  "contact_email": "",
+  "abn": "18 704 792 656",
+  "acn": "704 792 656",
+  "location": "",
+  "legal_documents_status": "draft",
+  "legal_documents_last_updated": "",
+  "logo_artwork_status": "redraw-pending-owner-approval",
+  "company_type": "Australian private company",
+  "trading_names": [
+    "LotWarden"
+  ],
+  "facts_source": "ACN, ABN and trading name as published by the owner on lotwarden.com.au (LotWarden repository commit 6aed618, December 2026)"
+}

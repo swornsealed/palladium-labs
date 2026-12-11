@@ -1,0 +1,2 @@
+# Brand package
+Extract into your project or give the ZIP to Claude. Ask Claude to read BRAND.md and merge CLAUDE.md into existing project instructions. The references folder preserves the original selected concepts; the assets folder contains flat vector redraws and exports. Transparent-dark means silver text for dark surfaces; transparent-light means navy text for light surfaces. Rounded app icons have transparent corners; platform-specific store submission may require opaque square artwork. Review vector appearance and trademark availability before final launch.

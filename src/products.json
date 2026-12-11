@@ -1,0 +1,169 @@
+{
+  "$description": "Portfolio registry. Add a product here and rebuild: the portfolio listings and a profile page are generated automatically. Every statement must come from the owner or from the product's own published website or README (sources below); leave a field empty rather than guessing, and its section is simply left off the page. Products keep their OWN names, logos and colours: never restyle them in the Palladium Labs palette (product logos drawn for light backgrounds are shown unchanged on a white plate). FIELDS: slug (URL), name, published (false = hidden), status (released | in-development | future | null), family (optional product family, e.g. The Warden Platform), sector, tagline, overview (paragraphs), audience, highlights ({title, text}), platforms, url, logo (file in src/product-assets/), logo_plate (true = show the logo on a white plate because it is drawn for light backgrounds), source (where the facts came from; not shown on the site).",
+  "products": [
+    {
+      "slug": "lotwarden",
+      "name": "LotWarden",
+      "published": true,
+      "status": "released",
+      "family": "The Warden Platform",
+      "sector": "Laboratory quality software",
+      "tagline": "Goods receiving and reagent lot traceability for accredited laboratories.",
+      "overview": [
+        "LotWarden records the receipt, acceptance and traceability of laboratory materials, from reagents and calibrators to controls and consumables. It reads scanned supplier delivery notes for an operator to check, then writes the confirmed entries to working copies of the laboratory's own logs.",
+        "Developed from experience in clinical laboratory practice, it is designed for restricted IT environments: it runs on the laboratory's licensed PCs with no internet connection, standalone or networked, and uses no AI. Nothing is written until a person confirms it.",
+        "LotWarden is the foundation of The Warden Platform, and supplies the lot records that EQAWarden links to external quality assessment results. LotWarden is a business name of Palladium Labs Pty Ltd, which operates the platform."
+      ],
+      "audience": "Stores officers, scientists and quality managers in accredited laboratories, including pathology, forensic, haematopoietic stem cell collection and cell therapy settings.",
+      "highlights": [
+        {
+          "title": "Delivery notes, checked by a person",
+          "text": "Scanned supplier delivery notes are read on the licensed PC. Low-confidence values are flagged, and anything that cannot be read is left blank for a person to enter."
+        },
+        {
+          "title": "Acceptance and release",
+          "text": "Each lot is checked against the department's acceptance register. Where licensed, critical lots are quarantined at receipt and released by a second person in settings that require it."
+        },
+        {
+          "title": "Lot history for recalls",
+          "text": "Every recorded lot is searchable across departments: its receipt, first use and removal, and who recorded each step."
+        },
+        {
+          "title": "Assessment packs",
+          "text": "Presentations and workbooks for NATA (ISO 15189 or ISO/IEC 17025), TGA and ISO 9001 assessments, with each item mapped to its clause."
+        }
+      ],
+      "platforms": [
+        "Laboratory PCs, offline"
+      ],
+      "url": "https://lotwarden.com.au/",
+      "logo": "lotwarden-lockup.svg",
+      "logo_plate": true,
+      "source": "LotWarden repository: index.html, about.html (lotwarden.com.au); trading name: LotWarden repository commit 6aed618",
+      "trading_as": "LotWarden"
+    },
+    {
+      "slug": "eqawarden",
+      "name": "EQAWarden",
+      "published": true,
+      "status": "released",
+      "family": "The Warden Platform",
+      "sector": "Laboratory quality software",
+      "tagline": "Structured review of RCPAQAP external quality assessment results, with traceable supporting evidence.",
+      "overview": [
+        "EQAWarden supports the review of RCPAQAP external quality assessment (EQA) results in chemistry, haematology and transfusion. It imports survey reports, scores each result against its analytical performance specification, and applies 59 documented rules to identify the findings that need review.",
+        "Potential causes are ranked by predefined evidence weights, and the suggested outcome sits beside the reviewer's own recorded decision and electronic sign-off. It uses no AI: the same inputs always give the same findings, and each finding shows the figures, rule and reference behind it.",
+        "EQAWarden is a central part of The Warden Platform. Linked with LotWarden on the licensed PC, it shows reagent, calibrator and control lot changes alongside EQA performance, and states the confidence of each association. Both products are offered by Palladium Labs Pty Ltd, trading as LotWarden."
+      ],
+      "audience": "Scientists, quality managers and chemical pathologists reviewing EQA performance in accredited laboratories. It works alongside the laboratory's LIS or LIMS and QC software, and replaces neither.",
+      "highlights": [
+        {
+          "title": "Import and verify",
+          "text": "Reads myQAP survey report PDFs, results files, Bio-Rad Unity IQC exports and LotWarden lot records, and shows what it read. Nothing is saved until a person confirms it."
+        },
+        {
+          "title": "59 documented rules",
+          "text": "Tests for clerical errors, whole-vial shifts, trends, lot steps, IQC agreement, method-group effects and cross-analyte patterns."
+        },
+        {
+          "title": "Evidence, then sign-off",
+          "text": "The reviewer records the outcome, cause and actions, then signs electronically. An outcome that differs from the suggestion asks for a reason."
+        },
+        {
+          "title": "Linked with LotWarden",
+          "text": "Associates EQA results with lot-use intervals from LotWarden's records, rated high, medium or low with the basis stated."
+        }
+      ],
+      "platforms": [
+        "Laboratory PCs, offline"
+      ],
+      "url": "https://lotwarden.com.au/eqawarden.html",
+      "logo": "eqawarden-lockup.svg",
+      "logo_plate": true,
+      "source": "LotWarden repository: eqawarden.html, eqawarden-and-lotwarden.html (lotwarden.com.au); trading name: LotWarden repository commit 6aed618",
+      "trading_as": "LotWarden"
+    },
+    {
+      "slug": "breathe-strong",
+      "name": "Breathe Strong",
+      "published": true,
+      "status": "in-development",
+      "family": "",
+      "sector": "Health and fitness",
+      "tagline": "A structured 52-week training program for men over 40 who snore. Fitness training, not a medical treatment.",
+      "overview": [
+        "Breathe Strong is a 52-week fitness program for men over 40 who snore. The app sets out each day: tongue and throat exercises, breathing training with a handheld trainer, cardiovascular fitness, strength and conditioning, an evening sleep-health routine and a one-minute morning log.",
+        "It was built by a medical scientist who began snoring himself, and draws on published research into the muscles that help keep the airway open during sleep. The aim: snore less, get stronger and fitter, and keep a clear record of progress.",
+        "Breathe Strong is not a medical treatment, and results vary. It is done alongside any treatment a doctor has prescribed, such as CPAP, never instead of it. Every 13 weeks the app produces a summary of training, measurements and snoring trend to take to a doctor."
+      ],
+      "audience": "Men over 40 who snore, whether they haven't trained in years or have never stopped. Foundation, Standard and Advanced levels adapt the physical training to each person.",
+      "highlights": [
+        {
+          "title": "Tongue and throat training",
+          "text": "The core of the program: a guided daily routine of about 12 minutes, shown step by step with airway drawings and a timer. No special equipment."
+        },
+        {
+          "title": "Four 13-week stages",
+          "text": "Awaken, Build, Reclaim and Thrive, each closed by a review, then a maintenance week to keep what has been built."
+        },
+        {
+          "title": "Three training levels",
+          "text": "A short health and fitness check suggests a starting level, with strength and cardio judged separately."
+        },
+        {
+          "title": "Progress to share with a doctor",
+          "text": "Nightly logs and 13-week summaries of training, measurements and snoring trend. Treatment decisions stay with the doctor."
+        }
+      ],
+      "platforms": [
+        "iPhone",
+        "Android"
+      ],
+      "url": "https://breathestrong.com.au/",
+      "logo": "",
+      "logo_plate": false,
+      "source": "breathe-strong-site repository: index.html, README.md, LAUNCH-CHECKLIST.md (breathestrong.com.au)"
+    },
+    {
+      "slug": "stride-and-stable",
+      "name": "Stride & Stable",
+      "published": true,
+      "status": "in-development",
+      "family": "",
+      "sector": "Equestrian",
+      "tagline": "Horse care and competition manager for Australian campdraft, rodeo, gymkhana and show competitors, built to work with no signal at the grounds.",
+      "overview": [
+        "Stride & Stable keeps each horse's papers, results, trips, health records and costs in one place, in place of the notebook in the glovebox, the spreadsheet at home and the photos of receipts on a phone.",
+        "It runs on a phone at grounds with no reception. Every screen works offline, and records stay on the device unless the rider chooses a Cloud account. With Cloud, what is recorded out bush syncs when the signal returns, and can be shared across a family or yard.",
+        "Stride & Stable keeps records only. It never suggests a feed, a dose or a treatment."
+      ],
+      "audience": "Competitors in campdraft, rodeo, gymkhana, show jumping, dressage and the show ring, and the families and yards that look after their horses.",
+      "highlights": [
+        {
+          "title": "Every horse, with its papers",
+          "text": "Breeding, brand, microchip and PIC, with registrations for ASHS, ABCRA, SCA, EA, PCA or any other body, and insurance alongside."
+        },
+        {
+          "title": "Every run, written down once",
+          "text": "Placing, score, time, penalties and prize money recorded at the gate, with starts, wins and average placing for each horse."
+        },
+        {
+          "title": "Trips and travel",
+          "text": "Each event planned as a trip, with reusable packing lists, entries and costs, and movement records to print before travelling."
+        },
+        {
+          "title": "Health and care",
+          "text": "Farrier, worming, vaccinations, medication and vet visits, withholding periods kept in view, and a printable ten-day drug log."
+        }
+      ],
+      "platforms": [
+        "Phone (installable web app)",
+        "Offline Edition"
+      ],
+      "url": "",
+      "logo": "",
+      "logo_plate": false,
+      "source": "Stride repository: site/index.html, README.md, docs/STATUS.md"
+    }
+  ]
+}
