@@ -68,6 +68,8 @@ Netlify, Cloudflare Pages, S3). Serve `404.html` as the not-found page. Set
 and publishes `site/` with GitHub Pages. Nothing goes live until Pages is turned on:
 **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 
+- Domain: **palladiumlabs.com.au** (`base_url` in `src/site.json`). Set the same domain under
+  Settings → Pages → Custom domain, with DNS pointing to GitHub Pages.
 - Without a custom domain the site is served at `https://swornsealed.github.io/palladium-labs/`.
   The workflow passes that address to the build (`PL_BASE_URL`), so links, the 404 page
   and the sitemap work from the sub-folder.

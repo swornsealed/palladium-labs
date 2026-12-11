@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://palladiumlabs.com.au/sitemap.xml
